@@ -1,0 +1,5 @@
+AKASHML_API_KEY=akml-ejENowRUfNdDbOKoQngOOqnIgVwfulUO
+BASE_URL=https://api.akashml.com/v1
+MODEL=meta-llama/Llama-3.3-70B-Instruct
+PORT=8080
+MAX_STEPS=6
